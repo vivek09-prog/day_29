@@ -1,0 +1,3 @@
+This project builds an end-to-end machine learning pipeline using Scikit-learn to predict passenger survival on the Titanic dataset. It uses features like age, sex, fare, and passenger class, while removing unnecessary columns for better efficiency. Missing values are handled using imputation, categorical variables are encoded with OneHotEncoder, and numerical features are scaled using MinMaxScaler. Feature selection is applied using SelectKBest, and a Decision Tree Classifier is used for prediction.
+
+All preprocessing and modeling steps are combined into a single pipeline, ensuring clean code, prevention of data leakage, and better reproducibility. This project demonstrates a practical and structured approach to building machine learning solutions.
